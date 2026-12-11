@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">ControlWiiv — Tu celular, tu mando para Cemu</title>
+  <desc id="desc">Portada oscura con acentos turquesa, conexión por hotspot y USB, y una ilustración del mando Android.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e28"/><stop offset="1" stop-color="#090f16"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182a36"/><stop offset="1" stop-color="#0a141c"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#71e1d1" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="418" rx="28" fill="url(#bg)" stroke="#293c49"/>
+  <rect x="1" y="1" width="1278" height="418" rx="28" fill="url(#grid)"/>
+  <circle cx="1120" cy="105" r="238" fill="none" stroke="#71e1d1" stroke-opacity=".08"/>
+  <circle cx="1120" cy="105" r="190" fill="none" stroke="#71e1d1" stroke-opacity=".06"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="56" y="44" width="116" height="26" rx="13" fill="#183831"/>
+    <text x="114" y="62" text-anchor="middle" fill="#91e8d4" font-size="11" font-weight="700" letter-spacing="1.6">CEMU × ANDROID</text>
+    <text x="55" y="151" fill="#e5edf2" font-size="68" font-weight="800" letter-spacing="1">Control<tspan fill="#71e1d1">Wiiv</tspan></text>
+    <text x="57" y="201" fill="#d5e3ec" font-size="27">Tu celular, tu mando para Cemu.</text>
+    <text x="58" y="238" fill="#8fa6b6" font-size="17">Una aventura en la PC. Los controles en tus manos.</text>
+    <g fill="#172b35" stroke="#35505b">
+      <rect x="57" y="277" width="146" height="39" rx="12"/>
+      <rect x="213" y="277" width="110" height="39" rx="12"/>
+      <rect x="333" y="277" width="148" height="39" rx="12"/>
+    </g>
+    <g fill="#bcece3" font-size="14" text-anchor="middle">
+      <text x="130" y="302">Wi-Fi / hotspot</text><text x="268" y="302">Cable USB</text><text x="407" y="302">Giroscopio DSU</text>
+    </g>
+    <text x="58" y="368" fill="#6f899a" font-size="12" letter-spacing="2">FLUTTER  /  ANDROID  /  WINDOWS  /  SIN ROUTER</text>
+  </g>
+  <g transform="translate(769 107)">
+    <rect x="13" y="14" width="432" height="235" rx="38" fill="#030a0e" opacity=".55"/>
+    <rect width="432" height="235" rx="34" fill="#1c313d" stroke="#4b6973" stroke-width="2"/>
+    <rect x="14" y="14" width="404" height="207" rx="23" fill="url(#screen)" stroke="#29404c"/>
+    <g fill="#203b46" stroke="#456370">
+      <rect x="36" y="34" width="62" height="21" rx="8"/><rect x="335" y="34" width="62" height="21" rx="8"/>
+      <circle cx="84" cy="110" r="38"/><circle cx="282" cy="160" r="31"/>
+    </g>
+    <g fill="#527781" stroke="#71e1d1" stroke-opacity=".7"><circle cx="84" cy="110" r="19"/><circle cx="282" cy="160" r="16"/></g>
+    <path d="M143 139h14v-14h15v14h14v15h-14v14h-15v-14h-14z" fill="#36535f"/>
+    <g fill="#1a313e" stroke="#476471"><circle cx="355" cy="83" r="17"/><circle cx="329" cy="110" r="17"/><circle cx="381" cy="110" r="17"/><circle cx="355" cy="137" r="17"/></g>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle"><text x="355" y="88" fill="#a4d5f2">X</text><text x="329" y="115" fill="#d5c598">Y</text><text x="381" y="115" fill="#71e1d1">A</text><text x="355" y="142" fill="#eeaa9e">B</text></g>
+    <circle cx="215" cy="98" r="32" fill="none" stroke="#71e1d1" stroke-opacity=".2"/>
+    <path d="M215 77l22 38h-44z" fill="none" stroke="#71e1d1" stroke-width="1.4" opacity=".85"/>
+    <path d="M175 183h67" stroke="#315563" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="211" cy="202" r="2.5" fill="#71e1d1"/>
+  </g>
+  <path d="M714 160q30 -28 60 0M725 173q19 -17 38 0M739 187h10" fill="none" stroke="#71e1d1" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>

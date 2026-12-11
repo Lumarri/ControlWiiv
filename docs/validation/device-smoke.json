@@ -1,0 +1,26 @@
+{
+  "all_buttons": true,
+  "buttons_seen": [
+    "A",
+    "B",
+    "DOWN",
+    "HOME",
+    "L",
+    "L3",
+    "LEFT",
+    "MINUS",
+    "PLUS",
+    "R",
+    "R3",
+    "RIGHT",
+    "UP",
+    "X",
+    "Y",
+    "ZL",
+    "ZR"
+  ],
+  "four_fingers_to_dsu": true,
+  "sensor_data": true,
+  "neutral_after_disconnect": true,
+  "phone_frames": 219
+}

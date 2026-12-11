@@ -1,0 +1,37 @@
+name: Reportar un problema
+description: Conexion, controles, movimiento o receptor de Windows.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Que ocurre
+      description: Explica que esperabas y que ocurre en realidad.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: "1. Abro el receptor..."
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Conexion
+      options:
+        - Wi-Fi / hotspot
+        - Cable USB por ADB
+        - Red de anclaje USB
+        - Aun no puedo conectar
+  - type: textarea
+    id: environment
+    attributes:
+      label: Entorno
+      description: Modelo del celular, version de Android, Windows, Cemu y ControlWiiv.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas o mensajes
+      description: Oculta el PIN y las direcciones de red personales antes de adjuntar capturas.
